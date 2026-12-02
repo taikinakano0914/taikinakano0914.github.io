@@ -27,24 +27,24 @@
 <body>
 
     <header class="phone-header">
-        <h3>Taiki Nakano</h3>
+        <h3><a href="index.html">Taiki Nakano</a></h3>
         <div id="myLinks">
             <a href="index.html">Home</a>
             <a href="projects.html">Projects</a>
             <a href="teaching.html">Teaching</a>
             <a href="blog/index.html">Blog</a>
+            <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle night mode"><i class="fa fa-moon-o"></i></button>
         </div>
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fa fa-bars"></i></a>
     </header>
 
         <div class="container">
             <div class="image-container">
-                <img class="image-midsize"
+                <!-- <img class="image-midsize"
                     src="images/tnakano.jpg" 
                     alt="Taiki Nakano"
                     onmouseover="this.src='images/tnakano-mfuji.jpg'" 
-                    onmouseout="this.src='images/tnakano.jpg'">
-                <!-- <img class="image-midsize" src="images/tnakano.jpg" alt="Taiki Nakano"> -->
+                    onmouseout="this.src='images/tnakano.jpg'"> -->
+                <img class="image-midsize" src="images/tnakano.jpg" alt="Taiki Nakano">
             </div>
 
             <div class="text-container">
@@ -53,9 +53,6 @@
                 <h3>
                     Automatic Control Laboratory<br>
                     ETH Zürich</h3>
-                <h3>
-                    Advisors: Florian Dörfler, Michael Muehlebach
-                </h3>
             </div>
         </div>
 
@@ -63,34 +60,35 @@
         <h2>Bio</h2>
         <div class="inline-container">
             <p>
-                I am a second year Ph.D. student at the <a href="https://learning-systems.org/">Max Planck ETH Center for Learning Systems (CLS)</a>, advised by <a href="http://people.ee.ethz.ch/~floriand/">Florian Dörfler</a> at ETH Zürich and <a href="https://sites.google.com/view/mmuehlebach/">Michael Muehlebach</a> at the Max Planck Institute for Intelligent Systems, Tübingen.
+                I am a Ph.D. student at the <a href="https://control.ee.ethz.ch">Automatic Control Laboratory</a> at ETH Zürich.
+                I am advised by <a href="http://people.ee.ethz.ch/~floriand/">Prof. Florian Dörfler</a> at ETH Zürich and <a href="https://sites.google.com/view/mmuehlebach/">Prof. Michael Muehlebach</a> at WU Wien.
+                I am affiliated with the <a href="https://learning-systems.org/">Max Planck ETH Center for Learning Systems (CLS)</a>. 
                 <br><br>
-                I received my master’s degree in Information Science and Technology from the University of Tokyo, Japan, in 2024. During my master's program, I was also an exchange student at ETH Zürich from 2022 until 2023. I received my bachelor's degree in Mathematical Engineering and Information Physics from the University of Tokyo in 2022.
-                <br><br>
-                My research interests include the intersection and the interplay between system theory, optimization and machine learning.
+                My research interests are in systems theory, optimization and machine learning, and the intersections between them.
+                Specifically, I am interested in data-driven control and online decision-making, including the study of theoretical foundations and applications in engineering domains, such as energy and transportation.
             </p>
         </div>
         
 
         <h2>News</h2>
-        <p>
+        <div class="scrollable-list">
             <ul>
                 <li>2025.09: How can we control interconnected systems with unknown dynamics and interconnection structure in a scalable fashion? We propose data-driven decentralized methods based on dissipativity: check out our new <a href="http://arxiv.org/abs/2509.14047">preprint</a>.</li>
                 <li>2025.07: I moved to the Automatic Control Lab (IfA) at ETH Zürich to continue my Ph.D. studies.</li>
-                <li>2025.06: I presented our work "Data-driven decentralized stabilization of interconnected systems based on dissipativity" at <a href="http://necsys25.org/">NecSys 2025</a>: check out the poster <a href="posters/Necsys2025.pdf">here</a>. </li> 
+                <li>2025.06: I presented our work "Data-driven decentralized stabilization of interconnected systems based on dissipativity" at <a href="http://necsys25.org/">NecSys 2025</a>: check out the poster <a href="posters/Necsys2025.pdf">here</a>. </li>
                 <li>2024.10: <a href="https://learning-systems.org/news/new-cls-representatives-team-9c45a97f-8e1c-4da6-8e1e-012be13cf96b">I have joined the CLS student representatives team</a>.</li>
                 <li>2024.08: Our paper <a href="https://www.jstage.jst.go.jp/article/sicetr/59/3/59_189/_article/-char/en">"Optimality of "Stubborn Strategy" in Bilateral Automatic Negotiation"</a> was awarded the Tomoda Prize from SICE.</li>
                 <li>2024.07: I started my Ph.D. studies at the Max Planck Institute for Intelligent Systems, Tübingen.</li>
             </ul>
-        </p>
-        
+        </div>
+
 
         <h2>Contact</h2>
         <p>
             <ul>
                 <li>Address: ETL I 15, Physikstrasse 3, 8092 Zürich, Switzerland</li>
                 <li>E-mail: <a href="mailto:nakanot@control.ee.ethz.ch">nakanot@control.ee.ethz.ch</a></li>
-                <li><a href="https://www.linkedin.com/in/taiki-nakano/">LinkedIn</a>
+                <li><a href="https://scholar.google.com/citations?user=F4JJbacAAAAJ&hl=en&oi=ao">Google Scholar</a>
             </ul>
         </p>
         

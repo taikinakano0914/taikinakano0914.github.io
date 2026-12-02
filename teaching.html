@@ -15,36 +15,21 @@
 
 <body>
     <header class="phone-header">
-        <h3>Taiki Nakano</h3>
+        <h3><a href="index.html">Taiki Nakano</a></h3>
         <div id="myLinks">
             <a href="index.html">Home</a>
             <a href="projects.html">Projects</a>
             <a href="teaching.html">Teaching</a>
             <a href="blog/index.html">Blog</a>
+            <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle night mode"><i class="fa fa-moon-o"></i></button>
         </div>
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fa fa-bars"></i></a>
     </header>
+
     
-    <h2>Teaching Assistant</h2>
-    <h3>Large-Scale Convex Optimization (Lecturer: Michael Muehlebach)</h3>
-    <p>
-        <ul>
-            <li><a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=187220&semkez=2025S&ansicht=LEHRVERANSTALTUNGEN&lang=en">2025 (block course)</a>: responsible for the recitations and the design of the midterm quiz.</li>
-        </ul>
-    </p>
 
-    <h3>Linear Systems Theory (Lecturer: John Lygeros)</h3>
-    <p>
-        <ul>
-            <li><a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?semkez=2025W&ansicht=ALLE&lerneinheitId=194178&lang=en">2025 Fall Semester</a>: responsible for the tutorials and the design of the final exam.</li>
-        </ul>
-    </p>
-
-
-    <h2>Current Projects (ETH Zürich)</h2>
-    <h3 id="div_id">Enhancing Stability of Large-Scale Power Systems via Learning Dissipativity</h3>
-        <h4>Co-supervised with Han Wang, Verena Häberle</h4>
-        <div class ="project-container">
+    <!-- <h3 id="div_id">Enhancing Stability of Large-Scale Power Systems via Learning Dissipativity</h3>
+        <h4>Master's thesis: co-supervised with Han Wang, Verena Häberle</h4> -->
+        <!-- <div class ="project-container">
             <p>
                 Modern power systems are nonlinear, complex, and interconnected with numerous heterogeneous components, causing significant challenges to system stability. 
                 Control theory techniques that provide stability guarantees typically rely on a simplified model and do not capture the nonlinear behavior of the dynamics, motivating a deep-learning-based approach.
@@ -54,9 +39,37 @@
             <div class="image-container">
                 <img class="image-midsize" src="images/ma-dissipativity.jpg" alt="Dissipativity">
             </div>
-        </div>
+        </div> -->
 
-    <h2>Student supervision (ETH Zürich)</h2>
+    <h2>Teaching</h2>
+    <ul>
+        <li>Large-Scale Convex Optimization (Lecturer: Dr. Michael Muehlebach): Spring 2025, Spring 2026</li>
+        <li>Linear Systems Theory (Lecturer: Prof. John Lygeros): Fall 2025, Fall 2026</li>
+    </ul>
+    <!-- <h3>Large-Scale Convex Optimization (Lecturer: Michael Muehlebach)</h3>
+    <p>
+        <ul>
+            <li><a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=187220&semkez=2025S&ansicht=LEHRVERANSTALTUNGEN&lang=en">2025 Spring Semester</a>: responsible for the recitations and the design of the midterm quiz.</li>
+            <li><a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=197868&semkez=2026S&ansicht=LEHRVERANSTALTUNGEN&lang=en">2026 Spring Semester</a>: responsible for the recitations and the design of the final exam.</li>
+        </ul>
+    </p> -->
+
+    <!-- <h3>Linear Systems Theory (Lecturer: John Lygeros)</h3>
+    <p>
+        <ul>
+            <li><a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?semkez=2025W&ansicht=ALLE&lerneinheitId=194178&lang=en">2025 Fall Semester</a>: responsible for the tutorials and the design of the final exam.</li>
+        </ul>
+    </p> -->
+
+    <h2>Supervision</h2>
+    <ul>
+        <li>Thierry Schwaller (Semester Project, 2026): Online Generative Modeling for Data-Driven Decision-Making
+            <div class="cosupervisor"><i>Co-supervised with Zhiyu He</i></div>
+        </li>
+        <li>Marius Baumann (Master thesis, 2026): Decentralized Nonlinear Large-Scale Power System Stabilization with Dissipativity-Guided Learning
+            <div class="cosupervisor"><i>Co-supervised with Dr. Han Wang, Dr. Verena Häberle</i></div>
+        </li>
+    </ul>
     <p>
         I am looking for motivated students with interests in the area of system theory, optimization, machine learning and related topics.
         If you want to work with me, please send me an email.
